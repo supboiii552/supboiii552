@@ -1,6 +1,6 @@
 ### BZN
 
-I am a high school developer interested in software development and cybersecurity, focusing on web applications, chat platforms, and interface tools. I also use AI to port games to the web.
+I am a high school developer interested in software development and cybersecurity, focusing on web applications, chat platforms, and interface tools. I also use AI to port games to the web. I mainly focus on web development.
 
 #### Languages & Tools
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
