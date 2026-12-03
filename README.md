@@ -16,5 +16,5 @@ I am a high school developer interested in software development and cybersecurit
 #### GitHub Stats & Activity
 ![Profile Views](https://komarev.com/ghpvc/?username=supboiii552&color=blue&style=flat-square)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=supboiii552&show_icons=true&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=supboiii552&layout=compact&hide_border=true)
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=supboiii552&show_icons=true&hide_border=true)
+![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=supboiii552&layout=compact&hide_border=true)
